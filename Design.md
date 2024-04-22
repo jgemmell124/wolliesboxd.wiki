@@ -1,2 +1,2 @@
 UML Diagram for Wolliesboxd
-<img width="897" alt="UML_diagram" src="https://github.com/jgemmell124/wolliesboxd/assets/26679299/9c9e37e0-30ae-4d8d-ad85-09dc1f72fb4f">
+<img width="833" alt="image" src="https://github.com/jgemmell124/wolliesboxd/assets/26679299/a58544e5-e9a5-4f89-96e7-613e025a1d9b">
